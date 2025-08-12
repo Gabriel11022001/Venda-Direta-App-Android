@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".views.LoginActivity"
+    android:background="@color/cinza_fundo_telas" >
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical" >
+
+        <!-- menu do topo do app -->
+        <include android:id="@+id/menu_topo" layout="@layout/menu_topo" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/txt_estamos_quase_la"
+            android:textColor="@color/principal"
+            android:textStyle="bold|italic"
+            android:textSize="20sp"
+            android:textAlignment="center"
+            android:layout_gravity="center"
+            android:layout_marginTop="40dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/txt_label_login"
+            android:textColor="@color/black"
+            android:textSize="16sp"
+            android:textStyle="bold|italic"
+            android:layout_marginStart="20dp"
+            android:layout_marginTop="40dp" />
+
+        <!-- campo de login -->
+        <EditText
+            android:id="@+id/edt_login"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/fundo_input"
+            android:layout_marginStart="20dp"
+            android:layout_marginEnd="20dp"
+            android:layout_marginTop="7dp"
+            android:elevation="5dp"
+            android:padding="12dp"
+            android:hint="@string/txt_hint_login"
+            android:textColor="@color/black"
+            android:textSize="14sp"
+            android:inputType="text" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/txt_label_senha"
+            android:textColor="@color/black"
+            android:textSize="16sp"
+            android:textStyle="bold|italic"
+            android:layout_marginStart="20dp"
+            android:layout_marginTop="20dp" />
+
+        <!-- campo de senha -->
+        <EditText
+            android:id="@+id/edt_senha"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/fundo_input"
+            android:layout_marginStart="20dp"
+            android:layout_marginEnd="20dp"
+            android:layout_marginTop="7dp"
+            android:elevation="5dp"
+            android:padding="12dp"
+            android:hint="@string/txt_hint_senha"
+            android:textColor="@color/black"
+            android:textSize="14sp"
+            android:inputType="textPassword" />
+
+        <!-- loader que vai aparecer quando o usuário estiver
+         fazendo o login no servidor -->
+        <LinearLayout
+            android:id="@+id/loader_login"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:padding="20dp"
+            android:layout_marginTop="20dp"
+            android:visibility="gone" >
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/txt_carregando"
+                android:textColor="@color/principal"
+                android:textStyle="italic"
+                android:textSize="16sp" />
+
+            <ProgressBar
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:indeterminate="true"
+                android:indeterminateTint="@color/principal"
+                android:layout_marginStart="10dp" />
+
+        </LinearLayout>
+
+        <!-- botão para o usuário realizar login no app -->
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btn_entrar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="20dp"
+            android:layout_marginEnd="20dp"
+            android:layout_marginBottom="20dp"
+            android:layout_marginTop="40dp"
+            android:background="@drawable/fundo_botao_padrao"
+            android:elevation="5dp"
+            android:text="@string/txt_btn_entrar"
+            android:textColor="@color/white"
+            android:textAllCaps="true"
+            android:textSize="16sp"
+            android:drawableEnd="@drawable/ic_entrar"
+            android:padding="10dp" />
+
+    </LinearLayout>
+
+</ScrollView>

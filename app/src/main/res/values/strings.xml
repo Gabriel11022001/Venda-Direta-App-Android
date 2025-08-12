@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Venda Direta</string>
+    <string name="txt_titulo_app">Venda Direta</string>
+    <string name="txt_estamos_quase_la">Estamos quase lá...</string>
+    <string name="txt_label_login">Login</string>
+    <string name="txt_hint_login">Digite o login...</string>
+    <string name="txt_label_senha">Senha</string>
+    <string name="txt_hint_senha">Digite a senha...</string>
+    <string name="txt_btn_entrar">Entrar</string>
+    <string name="txt_carregando">Carregando, aguarde...</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="txt_label_nome_categoria">Nome da categoria*</string>
+    <string name="txt_hint_digite_nome_categoria">Digite o nome da categoria...</string>
+    <string name="txt_btn_salvar">Salvar</string>
+    <string name="txt_ativo">Ativo</string>
+    <string name="txt_inativo">Inativo</string>
+    <string name="txt_titulo_dialo_sucesso">Sucesso!</string>
+    <string name="txt_ok">OK</string>
+</resources>

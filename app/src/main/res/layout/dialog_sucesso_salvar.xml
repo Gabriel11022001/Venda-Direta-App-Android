@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <!-- icone de sucesso de salvar -->
+    <ImageView
+        android:id="@+id/icone_sucesso_salvar"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        android:src="@drawable/ic_sucesso"
+        android:layout_marginTop="30dp" />
+
+    <!-- título do dialog de sucesso -->
+    <TextView
+        android:id="@+id/txt_titulo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/icone_sucesso_salvar"
+        android:layout_marginTop="20dp"
+        android:text="@string/txt_titulo_dialo_sucesso"
+        android:textColor="@color/principal"
+        android:textSize="20sp"
+        android:textStyle="bold|italic" />
+
+    <!-- mensagem do dialog de sucesso ao salvar -->
+    <TextView
+        android:id="@+id/txt_mensagem_sucesso"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/txt_titulo"
+        android:layout_margin="20dp"
+        android:textColor="@color/black"
+        android:textStyle="italic"
+        android:textSize="14sp"
+        android:lines="2"
+        android:textAlignment="center"
+        android:text="Cadastro efetivado com sucesso!" />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btn_ok"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/txt_mensagem_sucesso"
+        app:layout_constraintBottom_toBottomOf="parent"
+        android:layout_margin="20dp"
+        android:background="@drawable/fundo_botao_padrao"
+        android:elevation="5dp"
+        android:padding="12dp"
+        android:text="@string/txt_ok"
+        android:textColor="@color/white"
+        android:textSize="16sp"
+        android:textStyle="italic" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

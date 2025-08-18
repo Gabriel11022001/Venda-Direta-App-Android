@@ -44,6 +44,7 @@ public class HomeFragment extends VendaDiretaFragment implements View.OnClickLis
             // redirecionar para a tela de gestão de produtos
         } else if (v.getId() == this.binding.cardClientes.getId()) {
             // redirecionar para a tela de gestão de clientes
+            fragmentRedirecionar = new CadastroClienteFragment();
         } else if (v.getId() == this.binding.cardVendas.getId()) {
             // redirecionar para a tela de gestão de vendas
         } else if (v.getId() == this.binding.cardVendaDireta.getId()) {

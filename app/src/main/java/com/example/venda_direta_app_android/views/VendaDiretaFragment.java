@@ -1,5 +1,7 @@
 package com.example.venda_direta_app_android.views;
 
+import android.app.AlertDialog;
+import android.content.DialogInterface;
 import android.os.Bundle;
 
 import androidx.fragment.app.Fragment;
@@ -11,10 +13,12 @@ import android.view.ViewGroup;
 import com.example.venda_direta_app_android.R;
 import com.example.venda_direta_app_android.dialogs.DialogSucessoSalvar;
 import com.example.venda_direta_app_android.listeners.IOnRedirecionar;
+import com.example.venda_direta_app_android.loader.Loader;
 
 public class VendaDiretaFragment extends Fragment {
 
     private DialogSucessoSalvar dialogSucessoSalvar;
+    private Loader loader;
 
     public VendaDiretaFragment() {}
 
@@ -34,6 +38,7 @@ public class VendaDiretaFragment extends Fragment {
         super.onResume();
 
         this.dialogSucessoSalvar = new DialogSucessoSalvar(this.getContext());
+        this.loader = new Loader();
     }
 
     /**
@@ -61,12 +66,31 @@ public class VendaDiretaFragment extends Fragment {
 
     // apresentar alerta de erro para o usuário
     protected void apresentarAlertaErro(String mensagemErro) {
+        AlertDialog.Builder builder = new AlertDialog.Builder(this.getContext());
 
+        builder.setCancelable(false);
+        builder.setTitle("Atenção!");
+        builder.setMessage(mensagemErro);
+
+        builder.setPositiveButton("OK", new DialogInterface.OnClickListener() {
+            @Override
+            public void onClick(DialogInterface dialog, int which) {
+                dialog.dismiss();
+            }
+        });
+
+        AlertDialog alertDialog = builder.create();
+
+        alertDialog.show();
     }
 
     // apresentar um loader de carregamento
     protected void apresentarLoader(String mensagemLoader) {
         String mensagemApresentar = mensagemLoader.isEmpty() ? "Carregando, aguarde..." : mensagemLoader;
+
+        this.loader.setTxtMensagemLoader(mensagemApresentar);
+
+        this.loader.show(this.getActivity().getSupportFragmentManager(), "LoaderDialog");
     }
 
     // esconder o loader de carregamento

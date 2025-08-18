@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".views.CadastroEmailClienteFragment"
+    android:background="@color/cinza_fundo_telas" >
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical" >
+
+        <!-- menu do topo -->
+        <include layout="@layout/menu_topo" android:id="@+id/menu_topo" />
+
+        <!-- título da tela -->
+        <include layout="@layout/titulo_tela" android:id="@+id/titulo_tela" />
+
+        <!-- progresso cadastrado cliente -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="120dp"
+            android:layout_margin="10dp"
+            android:orientation="horizontal"
+            android:gravity="center" >
+
+            <!-- dados básícos do cliente -->
+            <LinearLayout
+                android:id="@+id/dados_basicos_cliente_esteira"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="@drawable/fundo_card"
+                android:elevation="5dp"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:layout_margin="5dp"
+                android:padding="10dp" >
+
+                <ImageView
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:src="@drawable/ic_clientes" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Dados Básicos"
+                    android:textColor="@color/principal"
+                    android:textSize="14sp"
+                    android:textStyle="italic|bold"
+                    android:textAlignment="center"
+                    android:layout_marginTop="10dp" />
+
+            </LinearLayout>
+
+            <!-- endereço do cliente -->
+            <LinearLayout
+                android:id="@+id/endereco_cliente_esteira"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="@drawable/fundo_card"
+                android:elevation="5dp"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:layout_margin="5dp"
+                android:padding="10dp" >
+
+                <ImageView
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:src="@drawable/ic_endereco" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Endereço"
+                    android:textColor="@color/principal"
+                    android:textSize="14sp"
+                    android:textStyle="italic|bold"
+                    android:textAlignment="center"
+                    android:layout_marginTop="10dp" />
+
+            </LinearLayout>
+
+            <!-- e-mails do cliente -->
+            <LinearLayout
+                android:id="@+id/emails_cliente_esteira"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="@drawable/fundo_card"
+                android:elevation="5dp"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:layout_margin="5dp" >
+
+                <ImageView
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:src="@drawable/ic_email" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="E-mails"
+                    android:textColor="@color/principal"
+                    android:textSize="14sp"
+                    android:textStyle="italic|bold"
+                    android:textAlignment="center"
+                    android:layout_marginTop="10dp" />
+
+            </LinearLayout>
+
+            <!-- telefones do cliente -->
+            <LinearLayout
+                android:id="@+id/telefones_cliente_esteira"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="@drawable/fundo_card"
+                android:elevation="5dp"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:layout_margin="5dp" >
+
+                <ImageView
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:src="@drawable/ic_telefone" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Telefones"
+                    android:textColor="@color/principal"
+                    android:textSize="14sp"
+                    android:textStyle="italic|bold"
+                    android:textAlignment="center"
+                    android:layout_marginTop="10dp" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <!-- RecyclerView com listagem dos e-mails do cliente -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recycler_emails_cliente"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+        
+        <!-- botão para prosseguir para a
+            tela de telefones do cliente -->
+        <include layout="@layout/btn_prosseguir" android:id="@+id/botao_prosseguir" />
+
+    </LinearLayout>
+
+</ScrollView>

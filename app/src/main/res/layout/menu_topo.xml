@@ -8,7 +8,7 @@
     android:paddingEnd="10dp"
     android:paddingTop="50dp"
     android:paddingBottom="20dp"
-    android:elevation="5dp">
+    android:elevation="5dp" >
 
     <!-- botão de retornar para a tela anterior -->
     <ImageButton

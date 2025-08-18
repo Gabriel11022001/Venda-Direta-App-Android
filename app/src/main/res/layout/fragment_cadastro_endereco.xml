@@ -1,0 +1,354 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".views.CadastroEnderecoFragment"
+    android:background="@color/cinza_fundo_telas" >
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical" >
+
+        <!-- menu do topo -->
+        <include layout="@layout/menu_topo" android:id="@+id/menu_topo" />
+
+        <!-- título da tela -->
+        <include layout="@layout/titulo_tela" android:id="@+id/titulo_tela" />
+
+        <!-- progresso cadastrado cliente -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="120dp"
+            android:layout_margin="10dp"
+            android:orientation="horizontal"
+            android:gravity="center" >
+
+            <!-- dados básícos do cliente -->
+            <LinearLayout
+                android:id="@+id/dados_basicos_cliente_esteira"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="@drawable/fundo_card"
+                android:elevation="5dp"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:layout_margin="5dp"
+                android:padding="10dp" >
+
+                <ImageView
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:src="@drawable/ic_clientes" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Dados Básicos"
+                    android:textColor="@color/principal"
+                    android:textSize="14sp"
+                    android:textStyle="italic|bold"
+                    android:textAlignment="center"
+                    android:layout_marginTop="10dp" />
+
+            </LinearLayout>
+
+            <!-- endereço do cliente -->
+            <LinearLayout
+                android:id="@+id/endereco_cliente_esteira"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="@drawable/fundo_card"
+                android:elevation="5dp"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:layout_margin="5dp"
+                android:padding="10dp" >
+
+                <ImageView
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:src="@drawable/ic_endereco" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Endereço"
+                    android:textColor="@color/principal"
+                    android:textSize="14sp"
+                    android:textStyle="italic|bold"
+                    android:textAlignment="center"
+                    android:layout_marginTop="10dp" />
+
+            </LinearLayout>
+
+            <!-- e-mails do cliente -->
+            <LinearLayout
+                android:id="@+id/emails_cliente_esteira"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="@drawable/fundo_card"
+                android:elevation="5dp"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:layout_margin="5dp" >
+
+                <ImageView
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:src="@drawable/ic_email" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="E-mails"
+                    android:textColor="@color/principal"
+                    android:textSize="14sp"
+                    android:textStyle="italic|bold"
+                    android:textAlignment="center"
+                    android:layout_marginTop="10dp" />
+
+            </LinearLayout>
+
+            <!-- telefones do cliente -->
+            <LinearLayout
+                android:id="@+id/telefones_cliente_esteira"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="@drawable/fundo_card"
+                android:elevation="5dp"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:layout_margin="5dp" >
+
+                <ImageView
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:src="@drawable/ic_telefone" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Telefones"
+                    android:textColor="@color/principal"
+                    android:textSize="14sp"
+                    android:textStyle="italic|bold"
+                    android:textAlignment="center"
+                    android:layout_marginTop="10dp" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/txt_label_cep_endereco_cliente"
+            android:textColor="@color/principal"
+            android:textStyle="italic"
+            android:textSize="16sp"
+            android:layout_marginStart="20dp"
+            android:layout_marginTop="40dp" />
+
+        <!-- cep do endereço do cliente -->
+        <EditText
+            android:id="@+id/edt_cep_endereco_cliente"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/txt_hint_cep_endereco_cliente"
+            android:layout_marginStart="20dp"
+            android:layout_marginEnd="20dp"
+            android:layout_marginTop="5dp"
+            android:elevation="5dp"
+            android:padding="12dp"
+            android:background="@drawable/fundo_input"
+            android:textSize="14sp"
+            android:textColor="@color/black"
+            android:inputType="text" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/txt_label_logradouro_endereco_cliente"
+            android:textColor="@color/principal"
+            android:textStyle="italic"
+            android:textSize="16sp"
+            android:layout_marginStart="20dp"
+            android:layout_marginTop="40dp" />
+
+        <!-- logradouro do endereço do cliente -->
+        <EditText
+            android:id="@+id/edt_logradouro_endereco_cliente"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/txt_hint_logradouro_endereco_cliente"
+            android:layout_marginStart="20dp"
+            android:layout_marginEnd="20dp"
+            android:layout_marginTop="5dp"
+            android:elevation="5dp"
+            android:padding="12dp"
+            android:background="@drawable/fundo_input"
+            android:textSize="14sp"
+            android:textColor="@color/black"
+            android:inputType="textMultiLine" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/txt_label_complemento_endereco_cliente"
+            android:textColor="@color/principal"
+            android:textStyle="italic"
+            android:textSize="16sp"
+            android:layout_marginStart="20dp"
+            android:layout_marginTop="40dp" />
+
+        <!-- complemento do endereço do cliente -->
+        <EditText
+            android:id="@+id/edt_complemento_endereco_cliente"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/txt_hint_complemento_endereco_cliente"
+            android:layout_marginStart="20dp"
+            android:layout_marginEnd="20dp"
+            android:layout_marginTop="5dp"
+            android:elevation="5dp"
+            android:padding="12dp"
+            android:background="@drawable/fundo_input"
+            android:textSize="14sp"
+            android:textColor="@color/black"
+            android:inputType="textMultiLine" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/txt_label_cidade_endereco_cliente"
+            android:textColor="@color/principal"
+            android:textStyle="italic"
+            android:textSize="16sp"
+            android:layout_marginStart="20dp"
+            android:layout_marginTop="40dp" />
+
+        <!-- cidade do endereço do cliente -->
+        <EditText
+            android:id="@+id/edt_cidade_endereco_cliente"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/txt_hint_cidade_endereco_cliente"
+            android:layout_marginStart="20dp"
+            android:layout_marginEnd="20dp"
+            android:layout_marginTop="5dp"
+            android:elevation="5dp"
+            android:padding="12dp"
+            android:background="@drawable/fundo_input"
+            android:textSize="14sp"
+            android:textColor="@color/black"
+            android:inputType="text" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/txt_label_bairro_endereco_cliente"
+            android:textColor="@color/principal"
+            android:textStyle="italic"
+            android:textSize="16sp"
+            android:layout_marginStart="20dp"
+            android:layout_marginTop="40dp" />
+
+        <!-- bairro do endereço do cliente -->
+        <EditText
+            android:id="@+id/edt_bairro_endereco_cliente"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/txt_hint_bairro_endereco_cliente"
+            android:layout_marginStart="20dp"
+            android:layout_marginEnd="20dp"
+            android:layout_marginTop="5dp"
+            android:elevation="5dp"
+            android:padding="12dp"
+            android:background="@drawable/fundo_input"
+            android:textSize="14sp"
+            android:textColor="@color/black"
+            android:inputType="text" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center" >
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_weight="1" >
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/txt_label_estado_endereco_cliente"
+                    android:textColor="@color/principal"
+                    android:textStyle="italic"
+                    android:textSize="16sp"
+                    android:layout_marginStart="20dp"
+                    android:layout_marginTop="40dp" />
+
+                <!-- uf do endereço do cliente -->
+                <Spinner
+                    android:id="@+id/spn_estado_endereco_cliente"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="20dp"
+                    android:layout_marginTop="5dp"
+                    android:layout_marginBottom="5dp" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_weight="1" >
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/txt_label_numero_endereco_cliente"
+                    android:textColor="@color/principal"
+                    android:textStyle="italic"
+                    android:textSize="16sp"
+                    android:layout_marginStart="20dp"
+                    android:layout_marginTop="40dp" />
+
+                <!-- número do endereço do cliente -->
+                <EditText
+                    android:id="@+id/edt_numero_endereco_cliente"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="@string/txt_hint_numero_endereco_cliente"
+                    android:layout_marginStart="20dp"
+                    android:layout_marginEnd="20dp"
+                    android:layout_marginTop="5dp"
+                    android:elevation="5dp"
+                    android:padding="12dp"
+                    android:background="@drawable/fundo_input"
+                    android:textSize="14sp"
+                    android:textColor="@color/black"
+                    android:inputType="text"
+                    android:layout_marginBottom="5dp" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <!-- botão para prosseguir para a
+            tela de e-mails do cliente -->
+        <include layout="@layout/btn_prosseguir" android:id="@+id/botao_prosseguir" />
+
+    </LinearLayout>
+
+</ScrollView>

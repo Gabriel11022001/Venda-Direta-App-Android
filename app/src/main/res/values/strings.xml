@@ -17,4 +17,27 @@
     <string name="txt_inativo">Inativo</string>
     <string name="txt_titulo_dialo_sucesso">Sucesso!</string>
     <string name="txt_ok">OK</string>
+    <string name="txt_label_nome_completo_cliente">Nome Completo*</string>
+    <string name="txt_hint_nome_completo_cliente">Digite o nome completo...</string>
+    <string name="txt_label_cpf_cliente">CPF*</string>
+    <string name="txt_hint_cpf_cliente">Digite o cpf do cliente...</string>
+    <string name="txt_label_data_nascimento_cliente">Data de Nascimento*</string>
+    <string name="txt_hint_data_nascimento_cliente">00/00/0000</string>
+    <string name="txt_label_status_cliente">Status</string>
+    <string name="txt_btn_prosseguir">Prosseguir</string>
+    <string name="txt_label_cep_endereco_cliente">CEP*</string>
+    <string name="txt_hint_cep_endereco_cliente">00000-000</string>
+    <string name="txt_label_logradouro_endereco_cliente">Logradouro*</string>
+    <string name="txt_hint_logradouro_endereco_cliente">Digite o logradouro...</string>
+    <string name="txt_label_complemento_endereco_cliente">Complemento*</string>
+    <string name="txt_hint_complemento_endereco_cliente">Digite o complemento...</string>
+    <string name="txt_label_cidade_endereco_cliente">Cidade*</string>
+    <string name="txt_hint_cidade_endereco_cliente">Digite a cidade...</string>
+    <string name="txt_label_bairro_endereco_cliente">Bairro*</string>
+    <string name="txt_hint_bairro_endereco_cliente">Digite o bairro...</string>
+    <string name="txt_label_estado_endereco_cliente">Estado</string>
+    <string name="txt_label_numero_endereco_cliente">Número</string>
+    <string name="txt_hint_numero_endereco_cliente">Digite o número...</string>
+    <string name="txt_titulo_adicionar_email">Adicionar E-mail</string>
+    <string name="txt_hint_digite_email">Digite o e-mail...</string>
 </resources>

@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@color/cinza_fundo_telas" >
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/txt_titulo_adicionar_email"
+        android:textColor="@color/principal"
+        android:textStyle="italic|bold"
+        android:textSize="16sp"
+        android:layout_gravity="center"
+        android:layout_marginTop="20dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="E-mail*"
+        android:textColor="@color/principal"
+        android:textStyle="italic"
+        android:textSize="16sp"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="30dp" />
+
+    <!-- email do cliente -->
+    <EditText
+        android:id="@+id/edt_email"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/txt_hint_digite_email"
+        android:layout_marginStart="20dp"
+        android:layout_marginEnd="20dp"
+        android:layout_marginTop="5dp"
+        android:elevation="5dp"
+        android:padding="12dp"
+        android:background="@drawable/fundo_input"
+        android:textSize="14sp"
+        android:textColor="@color/black"
+        android:inputType="textEmailAddress" />
+
+    <TextView
+        android:id="@+id/txt_erro"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="5dp"
+        android:textColor="@android:color/holo_red_dark"
+        android:text="Erro"
+        android:visibility="gone" />
+
+    <!-- botão para adicionaro e-mail -->
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/bnt_adicionar_email_listagem"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="20dp"
+        android:elevation="5dp"
+        android:background="@drawable/fundo_botao_padrao"
+        android:text="Adicionar"
+        android:textColor="@color/white"
+        android:textAllCaps="true"
+        android:textSize="14sp"
+        android:textStyle="italic" />
+
+</LinearLayout>
